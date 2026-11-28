@@ -33,7 +33,7 @@ const navlinks: navlinkInfo[] = [
 ];
 
 export function MobileHeader() {
-  const [isOpen, setIsOpen] = useState(true);
+  const [isOpen, setIsOpen] = useState(false);
 
   return (
     <header className="lg:hidden sticky top-0 z-30">
