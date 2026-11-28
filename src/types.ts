@@ -19,3 +19,9 @@ export const variationStyles: Record<buttonVariation, string> = {
   icon_ghost:
     'bg-cream-tinted border-3 border-cream-tinted transition ease-in-out hover:border-ink hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-ink hover:shadow-neo-md active:translate-x-0.5 active:translate-y-0.5 active:shadow-none',
 };
+
+export type navLinkInfo = {
+  id: string;
+  title: string;
+  icon: string;
+};
