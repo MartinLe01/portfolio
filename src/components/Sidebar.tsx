@@ -8,9 +8,9 @@ export function Sidebar() {
 
   return (
     <aside
-      className={`flex flex-col max-lg:hidden h-screen bg-cream-tinted border-r-3 border-ink ${isOpen ? 'max-w-60' : 'max-w-18'}`}
+      className={`flex flex-col max-lg:hidden h-screen bg-cream-tinted border-r-3 border-ink transition-[width] duration-900 ease-in-out overflow-hidden ${isOpen ? 'w-60' : 'w-18'}`}
     >
-      <div className="p-4 border-b-3 border-ink flex items-center justify-between">
+      <div className="p-4 border-b-3 border-ink flex items-center h-17">
         <a
           href="#"
           className={`font-display text-3xl font-extrabold ${isOpen ? 'block' : 'hidden'}`}
@@ -18,7 +18,11 @@ export function Sidebar() {
           [ML]
         </a>
 
-        <Button variant="icon_ghost" onClick={() => setIsOpen(!isOpen)}>
+        <Button
+          variant="icon_ghost"
+          onClick={() => setIsOpen(!isOpen)}
+          className="ml-auto"
+        >
           <img src={menu} alt="hamburger menu" className="w-8" />
         </Button>
       </div>
@@ -26,7 +30,7 @@ export function Sidebar() {
       <nav className="p-4 border-b-3 border-ink flex-1"></nav>
 
       <div className="p-4">
-        <LanguageSwitch current="en" isOpen={isOpen} />
+        <LanguageSwitch current="en" isOpen={isOpen} className="w-full" />
       </div>
     </aside>
   );

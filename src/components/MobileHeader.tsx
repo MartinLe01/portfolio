@@ -16,7 +16,7 @@ export function MobileHeader() {
         </a>
 
         <div className="flex items-center gap-2">
-          <LanguageSwitch current="en" />
+          <LanguageSwitch current="en" className="w-9.25" />
           <Button variant="icon_ghost" onClick={() => setIsOpen(!isOpen)}>
             <img src={menu} alt="hamburger menu" className="w-8" />
           </Button>
