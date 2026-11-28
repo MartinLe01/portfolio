@@ -4,11 +4,11 @@ import { useState } from 'react';
 import menu from '../assets/Hamburger_menu.svg';
 
 export function Sidebar() {
-  const [isOpen, setIsOpen] = useState(true);
+  const [isOpen, setIsOpen] = useState<boolean>(true);
 
   return (
     <aside
-      className={`max-lg:hidden h-screen bg-cream-tinted border-r-3 border-ink ${isOpen ? 'max-w-60' : 'max-w-18'}`}
+      className={`flex flex-col max-lg:hidden h-screen bg-cream-tinted border-r-3 border-ink ${isOpen ? 'max-w-60' : 'max-w-18'}`}
     >
       <div className="p-4 border-b-3 border-ink flex items-center justify-between">
         <a
@@ -23,10 +23,10 @@ export function Sidebar() {
         </Button>
       </div>
 
-      <div className="p-4 border-b-3 border-ink"></div>
+      <nav className="p-4 border-b-3 border-ink flex-1"></nav>
 
       <div className="p-4">
-        <LanguageSwitch current="en" />
+        <LanguageSwitch current="en" isOpen={isOpen} />
       </div>
     </aside>
   );
