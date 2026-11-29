@@ -34,8 +34,10 @@ export type Translations = {
     skills: string;
     contact: string;
     altTexts: {
-      openMenuIcon: string;
-      closeMenuIcon: string;
+      openIcon: string;
+      closeIcon: string;
+      expandSidebar: string;
+      collapseSidebar: string;
     };
   };
   home: {
@@ -43,7 +45,7 @@ export type Translations = {
     viewProjects: string;
     contactMe: string;
   };
-  aboutMe: {
+  about: {
     heading: string;
     text: string;
     tags: {
@@ -61,7 +63,7 @@ export type Translations = {
   projects: {
     heading: string;
   };
-  mySkills: {
+  skills: {
     heading: string;
     categories: {
       frontend: string;
