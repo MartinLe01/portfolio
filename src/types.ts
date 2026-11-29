@@ -25,3 +25,66 @@ export type navLinkInfo = {
   title: string;
   icon: string;
 };
+
+export type Translations = {
+  nav: {
+    home: string;
+    about: string;
+    projects: string;
+    skills: string;
+    contact: string;
+    altTexts: {
+      openMenuIcon: string;
+      closeMenuIcon: string;
+    };
+  };
+  home: {
+    greeting: string;
+    viewProjects: string;
+    contactMe: string;
+  };
+  aboutMe: {
+    heading: string;
+    text: string;
+    tags: {
+      openToWork: string;
+      prague: string;
+      remote: string;
+      bachelor: string;
+      czech: string;
+      english: string;
+    };
+    downloadCV: string;
+    githubLabel: string;
+    profilePicture: string;
+  };
+  projects: {
+    heading: string;
+  };
+  mySkills: {
+    heading: string;
+    categories: {
+      frontend: string;
+      design: string;
+      extras: string;
+      tools: string;
+    };
+  };
+  contact: {
+    heading: string;
+    infoCard: {
+      letsTalk: string;
+      infoText: string;
+      resume: string;
+      resumeLink: string;
+    };
+    formCard: {
+      name: string;
+      email: string;
+      message: string;
+      buttons: {
+        send: string;
+      };
+    };
+  };
+};

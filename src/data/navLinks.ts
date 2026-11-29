@@ -7,7 +7,7 @@ export const navLinks: navLinkInfo[] = [
     icon: 'home',
   },
   {
-    id: 'about-me',
+    id: 'about',
     title: 'About me',
     icon: 'person',
   },
@@ -17,7 +17,7 @@ export const navLinks: navLinkInfo[] = [
     icon: 'folder_code',
   },
   {
-    id: 'my-skills',
+    id: 'skills',
     title: 'My skills',
     icon: 'stacks',
   },
