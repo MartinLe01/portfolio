@@ -12,10 +12,85 @@ export const variationStyles: Record<buttonVariation, string> = {
   secondary:
     'bg-cream text-ink border-3 border-ink shadow-neo-sm px-4 py-2 md:px-6 md:py-3 transition ease-in-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-neo-md active:translate-x-[3px] active:translate-y-[3px] active:shadow-none',
   navlink_primary:
-    'bg-blueberry text-cream border-3 border-ink shadow-neo-sm px-4 py-2 w-full md:px-6 md:py-3 transition ease-in-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-neo-md active:translate-x-[3px] active:translate-y-[3px] active:shadow-none',
+    'bg-blueberry text-cream border-3 border-ink shadow-neo-sm px-4 py-2 md:p-0 transition ease-in-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-neo-md active:translate-x-[3px] active:translate-y-[3px] active:shadow-none',
   navlink_ghost:
-    'bg-cream-tinted border-3 border-cream-tinted px-4 py-2 w-full flex items-center gap-3 md:px-6 md:py-3 transition ease-in-out hover:border-ink hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-ink hover:shadow-neo-md active:translate-x-0.5 active:translate-y-0.5 active:shadow-none',
+    'bg-cream-tinted border-3 border-cream-tinted px-4 py-2 flex items-center md:p-0 gap-3 transition ease-in-out hover:border-ink hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-ink hover:shadow-neo-md active:translate-x-0.5 active:translate-y-0.5 active:shadow-none',
   icon: 'border-3 border-ink shadow-neo-sm shadow-ink bg-ink transition ease-in-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-neo-md active:translate-x-[3px] active:translate-y-[3px] active:shadow-none',
   icon_ghost:
     'bg-cream-tinted border-3 border-cream-tinted transition ease-in-out hover:border-ink hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-ink hover:shadow-neo-md active:translate-x-0.5 active:translate-y-0.5 active:shadow-none',
+};
+
+export type navLinkInfo = {
+  id: keyof Translations['nav']['links'];
+  title: string;
+  icon: string;
+};
+
+export type Language = 'en' | 'cs';
+
+export type Translations = {
+  nav: {
+    links: {
+      home: string;
+      about: string;
+      projects: string;
+      skills: string;
+      contact: string;
+    };
+    altTexts: {
+      openIcon: string;
+      closeIcon: string;
+      expandSidebar: string;
+      collapseSidebar: string;
+    };
+  };
+  home: {
+    greeting: string;
+    viewProjects: string;
+    contactMe: string;
+  };
+  about: {
+    heading: string;
+    text: string;
+    tags: {
+      openToWork: string;
+      prague: string;
+      remote: string;
+      bachelor: string;
+      czech: string;
+      english: string;
+    };
+    downloadCV: string;
+    githubLabel: string;
+    profilePicture: string;
+  };
+  projects: {
+    heading: string;
+  };
+  skills: {
+    heading: string;
+    categories: {
+      frontend: string;
+      design: string;
+      extras: string;
+      tools: string;
+    };
+  };
+  contact: {
+    heading: string;
+    infoCard: {
+      letsTalk: string;
+      infoText: string;
+      resume: string;
+      resumeLink: string;
+    };
+    formCard: {
+      name: string;
+      email: string;
+      message: string;
+      buttons: {
+        send: string;
+      };
+    };
+  };
 };

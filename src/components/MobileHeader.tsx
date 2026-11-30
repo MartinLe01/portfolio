@@ -1,39 +1,23 @@
 import { ButtonLink } from './ButtonLink';
 import { Button } from './Button';
 import { LanguageSwitch } from './LanguageSwitch';
-import menu from '../assets/Hamburger_menu.svg';
 import { useState } from 'react';
+import menu from '../assets/Hamburger_menu.svg';
+import { navLinks } from '../data/navLinks';
+import type { Language, Translations } from '../types';
 
-type navlinkInfo = {
-  title: string;
-  icon: string;
+type MobileHeaderProps = {
+  lang: Language;
+  onClick: (lang: Language) => void;
+  t: Translations;
 };
 
-const navlinks: navlinkInfo[] = [
-  {
-    title: 'Home',
-    icon: 'home',
-  },
-  {
-    title: 'About-me',
-    icon: 'person',
-  },
-  {
-    title: 'Projects',
-    icon: 'folder_code',
-  },
-  {
-    title: 'My-skills',
-    icon: 'stacks',
-  },
-  {
-    title: 'Contact',
-    icon: 'mail',
-  },
-];
+export function MobileHeader({ lang, onClick, t }: MobileHeaderProps) {
+  const [isOpen, setIsOpen] = useState(false);
 
-export function MobileHeader() {
-  const [isOpen, setIsOpen] = useState(true);
+  function switchLang() {
+    onClick(lang === 'en' ? 'cs' : 'en');
+  }
 
   return (
     <header className="lg:hidden sticky top-0 z-30">
@@ -43,7 +27,11 @@ export function MobileHeader() {
         </a>
 
         <div className="flex items-center gap-2">
-          <LanguageSwitch current="en" />
+          <LanguageSwitch
+            current={lang}
+            className="w-9.25"
+            onClick={switchLang}
+          />
           <Button variant="icon_ghost" onClick={() => setIsOpen(!isOpen)}>
             <img src={menu} alt="hamburger menu" className="w-8" />
           </Button>
@@ -55,14 +43,14 @@ export function MobileHeader() {
         className={`text-ink bg-cream-tinted p-5 border-b-3 border-ink absolute left-0 right-0 top-full transition-transform duration-300 ease-out motion-reduce:transition-none ${isOpen ? 'translate-y-0' : '-translate-y-full'}`}
       >
         <ul className="flex flex-col gap-2 w-full font-heading font-semibold">
-          {navlinks.map((item) => {
+          {navLinks.map((item) => {
             return (
-              <li key={item.title} className="flex items-center">
-                <ButtonLink variant="navlink_ghost">
+              <li key={item.id} className="flex items-center">
+                <ButtonLink variant="navlink_ghost" className="w-full">
                   <span className="material-symbols-outlined text-[32px]!">
                     {item.icon}
                   </span>
-                  {item.title.replaceAll('-', ' ')}
+                  {t.nav.links[item.id]}
                 </ButtonLink>
               </li>
             );
