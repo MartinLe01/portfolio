@@ -4,9 +4,20 @@ import { LanguageSwitch } from './LanguageSwitch';
 import { useState } from 'react';
 import menu from '../assets/Hamburger_menu.svg';
 import { navLinks } from '../data/navLinks';
+import type { Language, Translations } from '../types';
 
-export function MobileHeader() {
+type MobileHeaderProps = {
+  lang: Language;
+  onClick: (lang: Language) => void;
+  t: Translations;
+};
+
+export function MobileHeader({ lang, onClick, t }: MobileHeaderProps) {
   const [isOpen, setIsOpen] = useState(false);
+
+  function switchLang() {
+    onClick(lang === 'en' ? 'cs' : 'en');
+  }
 
   return (
     <header className="lg:hidden sticky top-0 z-30">
@@ -16,7 +27,11 @@ export function MobileHeader() {
         </a>
 
         <div className="flex items-center gap-2">
-          <LanguageSwitch current="en" className="w-9.25" />
+          <LanguageSwitch
+            current={lang}
+            className="w-9.25"
+            onClick={switchLang}
+          />
           <Button variant="icon_ghost" onClick={() => setIsOpen(!isOpen)}>
             <img src={menu} alt="hamburger menu" className="w-8" />
           </Button>
@@ -35,7 +50,7 @@ export function MobileHeader() {
                   <span className="material-symbols-outlined text-[32px]!">
                     {item.icon}
                   </span>
-                  {item.title}
+                  {t.nav.links[item.id]}
                 </ButtonLink>
               </li>
             );

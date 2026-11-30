@@ -14,7 +14,7 @@ function App() {
   return (
     <>
       <Sidebar lang={language} onClick={setLanguage} t={t} />
-      <MobileHeader />
+      <MobileHeader lang={language} onClick={setLanguage} t={t} />
     </>
   );
 }
