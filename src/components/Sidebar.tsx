@@ -1,7 +1,8 @@
 import { LanguageSwitch } from './LanguageSwitch';
 import { Button } from './Button';
 import { useState } from 'react';
-import menu from '../assets/Hamburger_menu.svg';
+import lpOpen from '../assets/left_panel_open.svg';
+import lpClose from '../assets/left_panel_close.svg';
 import { navLinks } from '../data/navLinks';
 import { ButtonLink } from './ButtonLink';
 import { type Language, type Translations } from '../types';
@@ -37,7 +38,7 @@ export function Sidebar({ lang, onClick, t }: SidebarProps) {
           className="ml-auto"
         >
           <img
-            src={menu}
+            src={isOpen ? lpClose : lpOpen}
             alt={
               isOpen === true
                 ? t.nav.altTexts.collapseSidebar
