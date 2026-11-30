@@ -4,9 +4,20 @@ import { useState } from 'react';
 import menu from '../assets/Hamburger_menu.svg';
 import { navLinks } from '../data/navLinks';
 import { ButtonLink } from './ButtonLink';
+import { type Language, type Translations } from '../types';
 
-export function Sidebar() {
+type SidebarProps = {
+  lang: Language;
+  onClick: (lang: Language) => void;
+  t: Translations;
+};
+
+export function Sidebar({ lang, onClick, t }: SidebarProps) {
   const [isOpen, setIsOpen] = useState<boolean>(true);
+
+  function switchLang() {
+    onClick(lang === 'en' ? 'cs' : 'en');
+  }
 
   return (
     <aside
@@ -25,7 +36,15 @@ export function Sidebar() {
           onClick={() => setIsOpen(!isOpen)}
           className="ml-auto"
         >
-          <img src={menu} alt="hamburger menu" className="w-8" />
+          <img
+            src={menu}
+            alt={
+              isOpen === true
+                ? t.nav.altTexts.collapseSidebar
+                : t.nav.altTexts.expandSidebar
+            }
+            className="w-8"
+          />
         </Button>
       </div>
 
@@ -43,7 +62,7 @@ export function Sidebar() {
                       isOpen ? 'opacity-100 delay-200' : 'opacity-0'
                     }`}
                   >
-                    {item.title}
+                    {t.nav.links[item.id]}
                   </span>
                 </ButtonLink>
               </li>
@@ -53,7 +72,12 @@ export function Sidebar() {
       </nav>
 
       <div className="p-4">
-        <LanguageSwitch current="en" isOpen={isOpen} className="w-full" />
+        <LanguageSwitch
+          current={lang}
+          isOpen={isOpen}
+          className="w-full"
+          onClick={switchLang}
+        />
       </div>
     </aside>
   );

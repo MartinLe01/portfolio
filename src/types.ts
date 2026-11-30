@@ -21,18 +21,22 @@ export const variationStyles: Record<buttonVariation, string> = {
 };
 
 export type navLinkInfo = {
-  id: string;
+  id: keyof Translations['nav']['links'];
   title: string;
   icon: string;
 };
 
+export type Language = 'en' | 'cs';
+
 export type Translations = {
   nav: {
-    home: string;
-    about: string;
-    projects: string;
-    skills: string;
-    contact: string;
+    links: {
+      home: string;
+      about: string;
+      projects: string;
+      skills: string;
+      contact: string;
+    };
     altTexts: {
       openIcon: string;
       closeIcon: string;

@@ -2,11 +2,13 @@ import { type Translations } from '../types';
 
 export const en: Translations = {
   nav: {
-    home: 'Home',
-    about: 'About Me',
-    projects: 'Projects',
-    skills: 'My Skills',
-    contact: 'Contact',
+    links: {
+      home: 'Home',
+      about: 'About Me',
+      projects: 'Projects',
+      skills: 'My Skills',
+      contact: 'Contact',
+    },
     altTexts: {
       openIcon: 'Open menu',
       closeIcon: 'Close menu',

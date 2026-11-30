@@ -1,12 +1,14 @@
 import { type Translations } from '../types';
 
-export const en: Translations = {
+export const cs: Translations = {
   nav: {
-    home: 'Domů',
-    about: 'O Mně',
-    projects: 'Projekty',
-    skills: 'Dovednosti',
-    contact: 'Kontakt',
+    links: {
+      home: 'Domů',
+      about: 'O Mně',
+      projects: 'Projekty',
+      skills: 'Dovednosti',
+      contact: 'Kontakt',
+    },
     altTexts: {
       openIcon: 'Otevřít menu',
       closeIcon: 'Zavřít menu',

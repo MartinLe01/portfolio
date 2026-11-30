@@ -1,5 +1,8 @@
-type LanguageSwitchProps = {
-  current: 'en' | 'cs';
+import { type Language } from '../types';
+import type { ComponentPropsWithoutRef } from 'react';
+
+type LanguageSwitchProps = ComponentPropsWithoutRef<'button'> & {
+  current: Language;
   isOpen?: boolean;
   className?: string;
 };
@@ -8,6 +11,7 @@ export function LanguageSwitch({
   current,
   isOpen = false,
   className,
+  ...rest
 }: LanguageSwitchProps) {
   const currentFull: string = current === 'en' ? 'English' : 'Čeština';
 
@@ -15,7 +19,7 @@ export function LanguageSwitch({
   const otherFull: string = current === 'en' ? 'Čeština' : 'English';
 
   return (
-    <button type="button" className={`relative ${className ?? ''}`}>
+    <button type="button" className={`relative ${className ?? ''}`} {...rest}>
       <span className="peer border-3 border-ink p-2 text-cream text-xs bg-blueberry relative z-10 transition ease-in-out whitespace-nowrap overflow-hidden flex items-center gap-1 hover:-translate-x-0.75 hover:-translate-y-0.75 active:translate-x-0.75 active:translate-y-0.75">
         {current.toUpperCase()}
         <span
