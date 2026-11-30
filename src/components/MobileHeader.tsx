@@ -31,7 +31,7 @@ export function MobileHeader() {
           {navLinks.map((item) => {
             return (
               <li key={item.id} className="flex items-center">
-                <ButtonLink variant="navlink_ghost">
+                <ButtonLink variant="navlink_ghost" className="w-full">
                   <span className="material-symbols-outlined text-[32px]!">
                     {item.icon}
                   </span>
