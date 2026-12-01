@@ -1,7 +1,7 @@
 import { MobileHeader } from './components/MobileHeader';
 import { type Language } from './types';
 import './App.css';
-import { Sidebar } from './components/Sidebar';
+import { Sidebar } from './components/Sidebar/Sidebar';
 import { useState } from 'react';
 import { en } from './i18n/en';
 import { cs } from './i18n/cs';
