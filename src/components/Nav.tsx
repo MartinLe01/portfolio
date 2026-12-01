@@ -1,6 +1,6 @@
 import { navLinks } from '../data/navLinks';
 import type { Translations } from '../types';
-import { ButtonLink } from './ButtonLink';
+import { ButtonLink } from './ui/ButtonLink';
 
 type NavProps = {
   isOpen: boolean;

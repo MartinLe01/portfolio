@@ -1,5 +1,5 @@
-import { ButtonLink } from './ButtonLink';
-import { Button } from './Button';
+import { ButtonLink } from './ui/ButtonLink';
+import { Button } from './ui/Button';
 import { LanguageSwitch } from './LanguageSwitch';
 import { useState } from 'react';
 import menu from '../assets/Hamburger_menu.svg';
