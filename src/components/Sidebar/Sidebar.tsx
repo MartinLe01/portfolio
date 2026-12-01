@@ -1,11 +1,9 @@
-import { LanguageSwitch } from './LanguageSwitch';
-import { Button } from './Button';
+import { LanguageSwitch } from '../LanguageSwitch';
+import { SidebarHeader } from './SidebarHeader';
 import { useState } from 'react';
-import lpOpen from '../assets/left_panel_open.svg';
-import lpClose from '../assets/left_panel_close.svg';
-import { navLinks } from '../data/navLinks';
-import { ButtonLink } from './ButtonLink';
-import { type Language, type Translations } from '../types';
+import { navLinks } from '../../data/navLinks';
+import { ButtonLink } from '../ButtonLink';
+import { type Language, type Translations } from '../../types';
 
 type SidebarProps = {
   lang: Language;
@@ -24,30 +22,7 @@ export function Sidebar({ lang, onClick, t }: SidebarProps) {
     <aside
       className={`flex flex-col max-lg:hidden h-screen bg-cream-tinted border-r-3 border-ink transition-[width] duration-900 ease-in-out overflow-hidden ${isOpen ? 'w-60' : 'w-18'}`}
     >
-      <div className="p-4 border-b-3 border-ink flex items-center h-17">
-        <a
-          href="#"
-          className={`font-display text-3xl font-extrabold ${isOpen ? 'block' : 'hidden'}`}
-        >
-          [ML]
-        </a>
-
-        <Button
-          variant="icon_ghost"
-          onClick={() => setIsOpen(!isOpen)}
-          className="ml-auto"
-        >
-          <img
-            src={isOpen ? lpClose : lpOpen}
-            alt={
-              isOpen === true
-                ? t.nav.altTexts.collapseSidebar
-                : t.nav.altTexts.expandSidebar
-            }
-            className="w-8"
-          />
-        </Button>
-      </div>
+      <SidebarHeader isOpen={isOpen} onClick={setIsOpen} t={t} />
 
       <nav className="border-b-3 border-ink flex-1 p-4  ">
         <ul className="flex flex-col gap-2 items-center w-full font-heading font-semibold">
