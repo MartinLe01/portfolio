@@ -46,11 +46,20 @@ export function MobileHeader({ lang, onClick, t }: MobileHeaderProps) {
           {navLinks.map((item) => {
             return (
               <li key={item.id} className="flex items-center">
-                <ButtonLink variant="navlink_ghost" className="w-full">
+                <ButtonLink
+                  variant="navlink_ghost"
+                  className="w-full h-9.5 py-5"
+                >
                   <span className="material-symbols-outlined text-[32px]!">
                     {item.icon}
                   </span>
-                  {t.nav.links[item.id]}
+                  <span
+                    className={`w-full h-9.5 whitespace-nowrap overflow-hidden flex items-center transition-opacity duration-200 ${
+                      isOpen ? 'opacity-100 delay-200' : 'opacity-0'
+                    }`}
+                  >
+                    {t.nav.links[item.id]}
+                  </span>
                 </ButtonLink>
               </li>
             );

@@ -9,7 +9,7 @@ type SidebarNavProps = {
 
 export function SidebarNav({ isOpen, t }: SidebarNavProps) {
   return (
-    <nav className="border-b-3 border-ink flex-1 p-4  ">
+    <nav className="border-b-3 border-ink flex-1 p-3">
       <ul className="flex flex-col gap-2 items-center w-full font-heading font-semibold">
         {navLinks.map((item) => {
           return (
