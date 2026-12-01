@@ -1,13 +1,13 @@
-import { navLinks } from '../../data/navLinks';
-import type { Translations } from '../../types';
-import { ButtonLink } from '../ButtonLink';
+import { navLinks } from '../data/navLinks';
+import type { Translations } from '../types';
+import { ButtonLink } from './ButtonLink';
 
-type SidebarNavProps = {
+type NavProps = {
   isOpen: boolean;
   t: Translations;
 };
 
-export function SidebarNav({ isOpen, t }: SidebarNavProps) {
+export function Nav({ isOpen, t }: NavProps) {
   return (
     <nav className="border-b-3 border-ink flex-1 p-3">
       <ul className="flex flex-col gap-2 items-center w-full font-heading font-semibold">
