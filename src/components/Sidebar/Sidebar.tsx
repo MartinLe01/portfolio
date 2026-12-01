@@ -1,8 +1,7 @@
 import { LanguageSwitch } from '../LanguageSwitch';
 import { SidebarHeader } from './SidebarHeader';
+import { SidebarNav } from './SidebarNav';
 import { useState } from 'react';
-import { navLinks } from '../../data/navLinks';
-import { ButtonLink } from '../ButtonLink';
 import { type Language, type Translations } from '../../types';
 
 type SidebarProps = {
@@ -24,28 +23,7 @@ export function Sidebar({ lang, onClick, t }: SidebarProps) {
     >
       <SidebarHeader isOpen={isOpen} onClick={setIsOpen} t={t} />
 
-      <nav className="border-b-3 border-ink flex-1 p-4  ">
-        <ul className="flex flex-col gap-2 items-center w-full font-heading font-semibold">
-          {navLinks.map((item) => {
-            return (
-              <li key={item.id} className="flex items-center w-full">
-                <ButtonLink variant="navlink_ghost" className="w-full h-9.5">
-                  <span className="material-symbols-outlined text-[32px]!">
-                    {item.icon}
-                  </span>
-                  <span
-                    className={`w-full h-9.5 whitespace-nowrap overflow-hidden flex items-center transition-opacity duration-200 ${
-                      isOpen ? 'opacity-100 delay-200' : 'opacity-0'
-                    }`}
-                  >
-                    {t.nav.links[item.id]}
-                  </span>
-                </ButtonLink>
-              </li>
-            );
-          })}
-        </ul>
-      </nav>
+      <SidebarNav isOpen={isOpen} t={t} />
 
       <div className="p-4">
         <LanguageSwitch
