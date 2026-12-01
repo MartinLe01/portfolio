@@ -2,7 +2,7 @@ import { LanguageSwitch } from '../LanguageSwitch';
 import { SidebarHeader } from './SidebarHeader';
 import { Nav } from '../Nav';
 import { useState } from 'react';
-import { type Language, type Translations } from '../../types';
+import { type Language, type Translations } from '../../../types';
 
 type SidebarProps = {
   lang: Language;

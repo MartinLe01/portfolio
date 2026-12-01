@@ -1,5 +1,5 @@
 import type { ComponentPropsWithoutRef } from 'react';
-import { type buttonVariation, variationStyles } from '../types';
+import { type buttonVariation, variationStyles } from '../../types';
 
 type ButtonProps = ComponentPropsWithoutRef<'button'> & {
   variant: buttonVariation;

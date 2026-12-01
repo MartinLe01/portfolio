@@ -1,10 +1,10 @@
-import { ButtonLink } from './ui/ButtonLink';
-import { Button } from './ui/Button';
-import { LanguageSwitch } from './LanguageSwitch';
+import { ButtonLink } from '../../ui/ButtonLink';
+import { Button } from '../../ui/Button';
+import { LanguageSwitch } from '../LanguageSwitch';
 import { useState } from 'react';
-import menu from '../assets/Hamburger_menu.svg';
-import { navLinks } from '../data/navLinks';
-import type { Language, Translations } from '../types';
+import menu from '../../../assets/Hamburger_menu.svg';
+import { navLinks } from '../../../data/navLinks';
+import type { Language, Translations } from '../../../types';
 
 type MobileHeaderProps = {
   lang: Language;
