@@ -1,6 +1,6 @@
 import { LanguageSwitch } from '../LanguageSwitch';
 import { SidebarHeader } from './SidebarHeader';
-import { Nav } from '../Nav';
+import { NavLinks } from '../NavLinks';
 import { useState } from 'react';
 import { type Language, type Translations } from '../../../types';
 
@@ -23,7 +23,9 @@ export function Sidebar({ lang, onClick, t }: SidebarProps) {
     >
       <SidebarHeader isOpen={isOpen} onClick={setIsOpen} t={t} />
 
-      <Nav isOpen={isOpen} t={t} />
+      <nav className="border-b-3 border-ink flex-1 p-3">
+        <NavLinks isOpen={isOpen} t={t} />
+      </nav>
 
       <div className="p-4">
         <LanguageSwitch
