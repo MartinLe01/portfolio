@@ -1,4 +1,4 @@
-import { type Language } from '../types';
+import { type Language } from '../../types';
 import type { ComponentPropsWithoutRef } from 'react';
 
 type LanguageSwitchProps = ComponentPropsWithoutRef<'button'> & {

@@ -1,10 +1,9 @@
-import { ButtonLink } from './ButtonLink';
-import { Button } from './Button';
-import { LanguageSwitch } from './LanguageSwitch';
+import { NavLinks } from '../NavLinks';
+import { Button } from '../../ui/Button';
+import { LanguageSwitch } from '../LanguageSwitch';
 import { useState } from 'react';
-import menu from '../assets/Hamburger_menu.svg';
-import { navLinks } from '../data/navLinks';
-import type { Language, Translations } from '../types';
+import menu from '../../../assets/Hamburger_menu.svg';
+import type { Language, Translations } from '../../../types';
 
 type MobileHeaderProps = {
   lang: Language;
@@ -42,29 +41,7 @@ export function MobileHeader({ lang, onClick, t }: MobileHeaderProps) {
         inert={!isOpen}
         className={`text-ink bg-cream-tinted p-5 border-b-3 border-ink absolute left-0 right-0 top-full transition-transform duration-300 ease-out motion-reduce:transition-none ${isOpen ? 'translate-y-0' : '-translate-y-full'}`}
       >
-        <ul className="flex flex-col gap-2 w-full font-heading font-semibold">
-          {navLinks.map((item) => {
-            return (
-              <li key={item.id} className="flex items-center">
-                <ButtonLink
-                  variant="navlink_ghost"
-                  className="w-full h-9.5 py-5"
-                >
-                  <span className="material-symbols-outlined text-[32px]!">
-                    {item.icon}
-                  </span>
-                  <span
-                    className={`w-full h-9.5 whitespace-nowrap overflow-hidden flex items-center transition-opacity duration-200 ${
-                      isOpen ? 'opacity-100 delay-200' : 'opacity-0'
-                    }`}
-                  >
-                    {t.nav.links[item.id]}
-                  </span>
-                </ButtonLink>
-              </li>
-            );
-          })}
-        </ul>
+        <NavLinks isOpen={isOpen} t={t} />
       </nav>
     </header>
   );

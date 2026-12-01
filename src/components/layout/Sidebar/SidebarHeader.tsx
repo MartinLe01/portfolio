@@ -1,7 +1,7 @@
-import { Button } from '../Button';
-import lpOpen from '../../assets/left_panel_open.svg';
-import lpClose from '../../assets/left_panel_close.svg';
-import type { Translations } from '../../types';
+import { Button } from '../../ui/Button';
+import lpOpen from '../../../assets/left_panel_open.svg';
+import lpClose from '../../../assets/left_panel_close.svg';
+import type { Translations } from '../../../types';
 
 type SidebarHeaderProps = {
   isOpen: boolean;
