@@ -18,7 +18,7 @@ function App() {
       <MobileHeader lang={language} onClick={setLanguage} t={t} />
 
       <main className="flex-1">
-        <HeroSection />
+        <HeroSection t={t} />
       </main>
     </div>
   );
