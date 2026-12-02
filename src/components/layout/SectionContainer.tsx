@@ -8,8 +8,12 @@ export function SectionContainer({
   className = 'gap-8',
 }: SectionContainerProps) {
   return (
-    <section className="p-16">
-      <div className={`max-w-300 flex flex-col ${className}`}>{children}</div>
+    <section className="p-16 h-screen">
+      <div
+        className={`max-w-300 flex flex-col h-full mx-auto w-full ${className}`}
+      >
+        {children}
+      </div>
     </section>
   );
 }
