@@ -27,11 +27,7 @@ export function SkillsSection({ t }: SkillsSectionProps) {
 
               <div className="flex flex-wrap gap-2">
                 {category.skills.map((skill) => (
-                  <Badge
-                    title={skill.title}
-                    imgSource={skill.logo}
-                    badgeStyles={skill.className}
-                  />
+                  <Badge title={skill.title} imgSource={skill.logo} />
                 ))}
               </div>
             </Card>

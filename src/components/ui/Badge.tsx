@@ -1,14 +1,11 @@
 type BadgeProps = {
   title: string;
   imgSource: string;
-  badgeStyles: string;
 };
 
-export function Badge({ title, imgSource, badgeStyles }: BadgeProps) {
+export function Badge({ title, imgSource }: BadgeProps) {
   return (
-    <div
-      className={`${badgeStyles} text-base border-3 inline-block p-0.75 md:pr-2`}
-    >
+    <div className="border-ink bg-[#FAFAFA] text-base border-3 inline-block p-0.75 md:pr-2">
       <div className="flex items-center md:gap-2">
         <img src={imgSource} alt={title} className="w-9" />
         <p className=" sr-only md:not-sr-only">{title}</p>

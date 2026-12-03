@@ -30,7 +30,7 @@ export const skillsCategory: SkillCategory[] = [
       {
         title: 'JavaScript',
         logo: javascriptLogo,
-        className: 'border-[#F7DF1E] bg-[#FBEE8E]',
+        className: 'border-[#9D8C06] bg-[#FDF5BA]',
       },
       {
         title: 'TypeScript',
