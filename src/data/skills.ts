@@ -7,6 +7,13 @@ import reactLogo from '../assets/logos/react.svg';
 import tailwindLogo from '../assets/logos/tailwindcss.svg';
 import designLogo from '../assets/logos/design.svg';
 import figmaLogo from '../assets/logos/figma.svg';
+import bootstrapLogo from '../assets/logos/bootstrap.svg';
+import wordpressLogo from '../assets/logos/wordpress.svg';
+import gitLogo from '../assets/logos/git.svg';
+import githubLogo from '../assets/logos/github.svg';
+import vscodeLogo from '../assets/logos/visualStudioCode.svg';
+import viteLogo from '../assets/logos/vite.svg';
+import vercelLogo from '../assets/logos/vercel.svg';
 
 type SkillCategory = {
   id: keyof Translations['skills']['categories'];
@@ -64,8 +71,12 @@ export const skillsCategory: SkillCategory[] = [
     wide: false,
     skills: [
       {
-        title: 'HTML',
-        logo: htmlLogo,
+        title: 'Bootstrap',
+        logo: bootstrapLogo,
+      },
+      {
+        title: 'WordPress',
+        logo: wordpressLogo,
       },
     ],
   },
@@ -74,8 +85,24 @@ export const skillsCategory: SkillCategory[] = [
     wide: true,
     skills: [
       {
-        title: 'HTML',
-        logo: htmlLogo,
+        title: 'Git',
+        logo: gitLogo,
+      },
+      {
+        title: 'GitHub',
+        logo: githubLogo,
+      },
+      {
+        title: 'VS Code',
+        logo: vscodeLogo,
+      },
+      {
+        title: 'Vite',
+        logo: viteLogo,
+      },
+      {
+        title: 'Vercel',
+        logo: vercelLogo,
       },
     ],
   },
