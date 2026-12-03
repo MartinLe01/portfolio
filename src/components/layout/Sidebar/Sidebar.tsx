@@ -19,7 +19,7 @@ export function Sidebar({ lang, onClick, t }: SidebarProps) {
 
   return (
     <aside
-      className={`flex flex-col max-lg:hidden h-screen fixed top-0 left-0 bg-cream-tinted border-r-3 border-ink transition-[width] duration-900 ease-in-out overflow-hidden ${isOpen ? 'w-60' : 'w-18'}`}
+      className={`flex flex-col max-lg:hidden h-screen sticky top-0 bg-cream-tinted border-r-3 border-ink transition-[width] duration-900 ease-in-out overflow-hidden ${isOpen ? 'w-60' : 'w-18'}`}
     >
       <SidebarHeader isOpen={isOpen} onClick={setIsOpen} t={t} />
 
