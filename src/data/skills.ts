@@ -6,14 +6,16 @@ import typescriptLogo from '../assets/logos/typescript.svg';
 import reactLogo from '../assets/logos/react.svg';
 import tailwindLogo from '../assets/logos/tailwindcss.svg';
 
-type skillCategory = {
+type SkillCategory = {
   id: keyof Translations['skills']['categories'];
+  wide: boolean;
   skills: Skill[];
 };
 
-export const skillsCategory: skillCategory[] = [
+export const skillsCategory: SkillCategory[] = [
   {
     id: 'frontend',
+    wide: true,
     skills: [
       {
         title: 'HTML',
@@ -49,6 +51,7 @@ export const skillsCategory: skillCategory[] = [
   },
   {
     id: 'design',
+    wide: false,
     skills: [
       {
         title: 'HTML',
@@ -59,6 +62,7 @@ export const skillsCategory: skillCategory[] = [
   },
   {
     id: 'extras',
+    wide: false,
     skills: [
       {
         title: 'HTML',
@@ -69,6 +73,7 @@ export const skillsCategory: skillCategory[] = [
   },
   {
     id: 'tools',
+    wide: true,
     skills: [
       {
         title: 'HTML',

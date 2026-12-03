@@ -17,16 +17,23 @@ export function SkillsSection({ t }: SkillsSectionProps) {
       <div className="grid grid-cols-4 grid-rows-2 gap-8">
         {skillsCategory.map((category) => {
           return (
-            <Card key={category.id}>
-              <h3>{t.skills.categories[category.id]}</h3>
+            <Card
+              key={category.id}
+              className={category.wide ? 'col-span-3' : 'col-span-1'}
+            >
+              <h3 className="mb-2.5 font-heading text-[30px] font-semibold">
+                {t.skills.categories[category.id]}
+              </h3>
 
-              {category.skills.map((skill) => (
-                <Badge
-                  title={skill.title}
-                  imgSource={skill.logo}
-                  badgeStyles={skill.className}
-                />
-              ))}
+              <div className="flex flex-wrap gap-2">
+                {category.skills.map((skill) => (
+                  <Badge
+                    title={skill.title}
+                    imgSource={skill.logo}
+                    badgeStyles={skill.className}
+                  />
+                ))}
+              </div>
             </Card>
           );
         })}
