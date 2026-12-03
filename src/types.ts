@@ -29,7 +29,6 @@ export type navLinkInfo = {
 export type Skill = {
   title: string;
   logo: string;
-  className: string;
 };
 
 export type Language = 'en' | 'cs';

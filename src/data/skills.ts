@@ -22,32 +22,26 @@ export const skillsCategory: SkillCategory[] = [
       {
         title: 'HTML',
         logo: htmlLogo,
-        className: 'border-[#E34F26] bg-[#F2AB97]',
       },
       {
         title: 'CSS',
         logo: cssLogo,
-        className: 'border-[#663399] bg-[#AD85D6]',
       },
       {
         title: 'JavaScript',
         logo: javascriptLogo,
-        className: 'border-[#9D8C06] bg-[#FDF5BA]',
       },
       {
         title: 'TypeScript',
         logo: typescriptLogo,
-        className: 'border-[#3178C6] bg-[#A1C3E8]',
       },
       {
         title: 'React',
         logo: reactLogo,
-        className: 'border-[#61DAFB] bg-[#B9EFFD]',
       },
       {
         title: 'Tailwind CSS',
         logo: tailwindLogo,
-        className: 'border-[#06B6D4] bg-[#61E3FA]',
       },
     ],
   },
@@ -58,12 +52,10 @@ export const skillsCategory: SkillCategory[] = [
       {
         title: 'UX/UI Design',
         logo: designLogo,
-        className: 'border-[#E34F26] bg-[#F2AB97]',
       },
       {
         title: 'Figma',
         logo: figmaLogo,
-        className: 'border-[#E34F26] bg-[#F2AB97]',
       },
     ],
   },
@@ -74,7 +66,6 @@ export const skillsCategory: SkillCategory[] = [
       {
         title: 'HTML',
         logo: htmlLogo,
-        className: 'border-[#E34F26] bg-[#F2AB97]',
       },
     ],
   },
@@ -85,7 +76,6 @@ export const skillsCategory: SkillCategory[] = [
       {
         title: 'HTML',
         logo: htmlLogo,
-        className: 'border-[#E34F26] bg-[#F2AB97]',
       },
     ],
   },
