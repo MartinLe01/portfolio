@@ -5,6 +5,8 @@ import javascriptLogo from '../assets/logos/javascript.svg';
 import typescriptLogo from '../assets/logos/typescript.svg';
 import reactLogo from '../assets/logos/react.svg';
 import tailwindLogo from '../assets/logos/tailwindcss.svg';
+import designLogo from '../assets/logos/design.svg';
+import figmaLogo from '../assets/logos/figma.svg';
 
 type SkillCategory = {
   id: keyof Translations['skills']['categories'];
@@ -54,8 +56,13 @@ export const skillsCategory: SkillCategory[] = [
     wide: false,
     skills: [
       {
-        title: 'HTML',
-        logo: htmlLogo,
+        title: 'UX/UI Design',
+        logo: designLogo,
+        className: 'border-[#E34F26] bg-[#F2AB97]',
+      },
+      {
+        title: 'Figma',
+        logo: figmaLogo,
         className: 'border-[#E34F26] bg-[#F2AB97]',
       },
     ],
