@@ -42,7 +42,7 @@ export function AboutSection({ t }: AboutSectionProps) {
           </div>
         </Card>
         <Card className="col-span-2">
-          <div className="aspect-3/4 w-full border-3 border-ink bg-cream flex items-center justify-center">
+          <div className="aspect-4/5 w-full border-3 border-ink bg-cream flex items-center justify-center">
             <span className="font-heading text-6xl font-bold">ML</span>
           </div>
         </Card>
