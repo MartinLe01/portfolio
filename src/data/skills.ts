@@ -11,39 +11,69 @@ type skillCategory = {
   skills: Skill[];
 };
 
-export const frontend: skillCategory[] = [
+export const skillsCategory: skillCategory[] = [
   {
     id: 'frontend',
     skills: [
       {
         title: 'HTML',
         logo: htmlLogo,
-        colors: 'border-[#E34F26] bg-[#F2AB97]',
+        className: 'border-[#E34F26] bg-[#F2AB97]',
       },
       {
         title: 'CSS',
         logo: cssLogo,
-        colors: 'border-[#663399] bg-[#AD85D6]',
+        className: 'border-[#663399] bg-[#AD85D6]',
       },
       {
         title: 'JavaScript',
         logo: javascriptLogo,
-        colors: 'border-[#F7DF1E] bg-[#FBEE8E]',
+        className: 'border-[#F7DF1E] bg-[#FBEE8E]',
       },
       {
         title: 'TypeScript',
         logo: typescriptLogo,
-        colors: 'border-[#3178C6] bg-[#A1C3E8]',
+        className: 'border-[#3178C6] bg-[#A1C3E8]',
       },
       {
         title: 'React',
         logo: reactLogo,
-        colors: 'border-[#61DAFB] bg-[#B9EFFD]',
+        className: 'border-[#61DAFB] bg-[#B9EFFD]',
       },
       {
         title: 'Tailwind CSS',
         logo: tailwindLogo,
-        colors: 'border-[#06B6D4] bg-[#61E3FA]',
+        className: 'border-[#06B6D4] bg-[#61E3FA]',
+      },
+    ],
+  },
+  {
+    id: 'design',
+    skills: [
+      {
+        title: 'HTML',
+        logo: htmlLogo,
+        className: 'border-[#E34F26] bg-[#F2AB97]',
+      },
+    ],
+  },
+  {
+    id: 'extras',
+    skills: [
+      {
+        title: 'HTML',
+        logo: htmlLogo,
+        className: 'border-[#E34F26] bg-[#F2AB97]',
+      },
+    ],
+  },
+  {
+    id: 'tools',
+    skills: [
+      {
+        title: 'HTML',
+        logo: htmlLogo,
+        className: 'border-[#E34F26] bg-[#F2AB97]',
       },
     ],
   },
