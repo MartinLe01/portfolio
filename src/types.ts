@@ -26,6 +26,12 @@ export type navLinkInfo = {
   icon: string;
 };
 
+export type skillsInfo = {
+  id: string;
+  title: string;
+  logo: string;
+};
+
 export type Language = 'en' | 'cs';
 
 export type Translations = {
