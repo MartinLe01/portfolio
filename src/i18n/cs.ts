@@ -25,7 +25,7 @@ export const cs: Translations = {
     heading: 'O MNĚ',
     text: [
       'Ahoj, jsem Chi Thanh Le, ale klidně mi můžete říkat Martin. Frontend vývojář pracující s Reactem a TypeScriptem, s přesahem do UX/UI designu.',
-      'Vystudoval jsem obor Aplikovaná informatika, kde jsem se dostal k webovému vývoji a UX/UI designu. Po dokončení studia jsem se zaměřil na rozšiřování svých frontendových dovedností U+2013 hlavně React, TypeScript a Tailwind CSS. Nejlépe se učím tím, že stavím projekty od plánování až po nasazení. Moje projekty mě naučily, jak důležité je plánování, takže si design a strukturu promyslím dřív, než začnu programovat. Teď hledám svou první práci jako junior frontend vývojář v Praze.',
+      'Vystudoval jsem obor Aplikovaná informatika, kde jsem se dostal k webovému vývoji a UX/UI designu. Po dokončení studia jsem se zaměřil na rozšiřování svých frontendových dovedností - hlavně React, TypeScript a Tailwind CSS. Nejlépe se učím tím, že stavím projekty od plánování až po nasazení. Moje projekty mě naučily, jak důležité je plánování, takže si design a strukturu promyslím dřív, než začnu programovat. Teď hledám svou první práci jako junior frontend vývojář v Praze.',
     ],
     tags: {
       openToWork: 'Hledám práci',
