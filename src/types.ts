@@ -26,8 +26,7 @@ export type navLinkInfo = {
   icon: string;
 };
 
-export type skillsInfo = {
-  id: string;
+export type Skill = {
   title: string;
   logo: string;
   colors: string;
