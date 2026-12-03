@@ -51,7 +51,7 @@ export type Translations = {
   };
   about: {
     heading: string;
-    text: string;
+    text: string[];
     tags: {
       openToWork: string;
       prague: string;
