@@ -30,6 +30,7 @@ export type skillsInfo = {
   id: string;
   title: string;
   logo: string;
+  colors: string;
 };
 
 export type Language = 'en' | 'cs';
