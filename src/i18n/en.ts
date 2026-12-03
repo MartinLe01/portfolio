@@ -23,7 +23,10 @@ export const en: Translations = {
   },
   about: {
     heading: 'ABOUT ME',
-    text: "Hi, I'm Chi Thanh Le, but you can just call me Martin. I'm a frontend developer building with React and TypeScript, with a background in UX/UI design.\nI studied Applied Informatics, where I got into web development and UX/UI design. After graduating, I focused on expanding my frontend skills - mainly React, TypeScript, and Tailwind CSS. I learn best by building projects from planning all the way to deployment. My projects have taught me the value of planning, so I design and structure things before I do any coding. I am now looking for my first job as a junior frontend developer in Prague.",
+    text: [
+      "Hi, I'm Chi Thanh Le, but you can just call me Martin. I'm a frontend developer building with React and TypeScript, with a background in UX/UI design.",
+      'I studied Applied Informatics, where I got into web development and UX/UI design. After graduating, I focused on expanding my frontend skills - mainly React, TypeScript, and Tailwind CSS. I learn best by building projects from planning all the way to deployment. My projects have taught me the value of planning, so I design and structure things before I do any coding. I am now looking for my first job as a junior frontend developer in Prague.',
+    ],
     tags: {
       openToWork: 'Open to work',
       prague: 'Prague',
